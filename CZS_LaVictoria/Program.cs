@@ -13,7 +13,7 @@ namespace CZS_LaVictoria
         [STAThread]
         static void Main()
         {
-            Syncfusion.Licensing.SyncfusionLicenseProvider.RegisterLicense("NDgxMTM2QDMxMzkyZTMyMmUzMGZQRzdjU0lOdjZCRUxYcWE2K2JIUEl4aHFZN0lmRjBJUUJKTHhvUHBRNGc9");
+            Syncfusion.Licensing.SyncfusionLicenseProvider.RegisterLicense("NDAwOTgxM0AzMzMwMmUzMDJlMzAzYjMzMzAzYmMyYWZwZWdHWlVoU2lmTzlCaDlQSXhwOExORWpmVkIzVW5DSFpCandnTWc9");
             Thread.CurrentThread.CurrentUICulture = new System.Globalization.CultureInfo("es-MX");
 
             GlobalConfig.InitializeSql();
